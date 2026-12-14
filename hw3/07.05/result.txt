@@ -1,0 +1,16 @@
+-----------------------------------------------------------
+Benchmark                 Time             CPU   Iterations
+-----------------------------------------------------------
+bench_sort/1          0.081 ms        0.081 ms         8588
+bench_sort/2          0.070 ms        0.070 ms        10216
+bench_sort/4          0.066 ms        0.066 ms        10740
+bench_sort/8          0.066 ms        0.066 ms        10503
+bench_sort/16         0.076 ms        0.076 ms         9598
+bench_sort/32         0.095 ms        0.095 ms         7352
+bench_sort/64         0.154 ms        0.154 ms         4448
+bench_sort/128        0.259 ms        0.259 ms         2754
+bench_sort/256        0.461 ms        0.461 ms         1427
+bench_sort/512        0.850 ms        0.850 ms          844
+bench_sort/1024        1.63 ms         1.63 ms          439
+bench_sort/4096        6.08 ms         6.08 ms          115
+bench_sort/10000        113 ms          113 ms            6
